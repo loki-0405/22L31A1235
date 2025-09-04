@@ -1,0 +1,22 @@
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T06:53:43.177Z"}
+{"level":"info","message":"POST /shorturls - 400 - 12ms","timestamp":"2025-09-04T06:53:43.188Z"}
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T06:54:15.821Z"}
+{"level":"info","message":"POST /shorturls - 400 - 3ms","timestamp":"2025-09-04T06:54:15.824Z"}
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T06:54:25.099Z"}
+{"level":"info","message":"POST /shorturls - 400 - 19ms","timestamp":"2025-09-04T06:54:25.117Z"}
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T06:58:22.754Z"}
+{"level":"info","message":"POST /shorturls - 400 - 23ms","timestamp":"2025-09-04T06:58:22.776Z"}
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T07:05:09.180Z"}
+{"level":"info","message":"POST /shorturls - 400 - 13ms","timestamp":"2025-09-04T07:05:09.192Z"}
+{"level":"info","message":"GET /main.34dd58de5622454ae726.hot-update.json - IP: ::1","timestamp":"2025-09-04T07:09:54.052Z"}
+{"level":"info","message":"GET /main.34dd58de5622454ae726.hot-update.json - 404 - 5ms","timestamp":"2025-09-04T07:09:54.056Z"}
+{"level":"info","message":"GET / - IP: ::1","timestamp":"2025-09-04T07:09:54.100Z"}
+{"level":"info","message":"GET / - 404 - 7ms","timestamp":"2025-09-04T07:09:54.107Z"}
+{"level":"info","message":"GET /favicon.ico - IP: ::1","timestamp":"2025-09-04T07:09:54.941Z"}
+{"level":"info","message":"GET /favicon.ico - 404 - 4ms","timestamp":"2025-09-04T07:09:54.945Z"}
+{"level":"info","message":"GET / - IP: ::1","timestamp":"2025-09-04T07:10:51.199Z"}
+{"level":"info","message":"GET / - 404 - 20ms","timestamp":"2025-09-04T07:10:51.217Z"}
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T07:12:06.435Z"}
+{"level":"info","message":"POST /shorturls - 400 - 3ms","timestamp":"2025-09-04T07:12:06.438Z"}
+{"level":"info","message":"POST /shorturls - IP: ::1","timestamp":"2025-09-04T07:12:16.942Z"}
+{"level":"info","message":"POST /shorturls - 400 - 2ms","timestamp":"2025-09-04T07:12:16.944Z"}
